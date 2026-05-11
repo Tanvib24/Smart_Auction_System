@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🔨 Smart Auction Platform MVP
 
 A full-stack real-time auction platform built with React, Node.js, Express, MongoDB, and Socket.IO.
@@ -184,13 +183,7 @@ auction-platform/
 - User profiles
 - Watchlist feature
 
-## 📝 License
-
-MIT
-
 ## 👨‍💻 Author
 
 Built as an MVP demonstration project
 =======
-# Smart_Auction_System
->>>>>>> f1ed115c1695f8cb8d4bb69a722fd23ea1bb4e62
